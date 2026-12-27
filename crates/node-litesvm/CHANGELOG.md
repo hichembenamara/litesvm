@@ -1,5 +1,13 @@
 # LiteSVM (NodeJS) Changelog
 
+## [1.6.6](https://github.com/LiteSVM/litesvm/compare/node-v1.6.5...node-v1.6.6) (2026-12-27)
+
+
+### Bug Fixes
+
+* keep accounts unchanged when add_program fails ([#503](https://github.com/LiteSVM/litesvm/issues/503)) ([aa65f75](https://github.com/LiteSVM/litesvm/commit/aa65f75791ce65b0a542774bfdde796c2f9aedb2))
+* **node:** make enum members available at run time ([#497](https://github.com/LiteSVM/litesvm/issues/497)) ([c714de4](https://github.com/LiteSVM/litesvm/commit/c714de464b1ca82593d10a8c57f0d7d93a686671))
+
 ## [1.6.5] - 2026-12-22
 
 ### Changed

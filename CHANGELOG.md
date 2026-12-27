@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.18.6](https://github.com/LiteSVM/litesvm/compare/v0.18.5...v0.18.6) (2026-12-27)
+
+
+### Bug Fixes
+
+* keep accounts unchanged when add_program fails ([#503](https://github.com/LiteSVM/litesvm/issues/503)) ([aa65f75](https://github.com/LiteSVM/litesvm/commit/aa65f75791ce65b0a542774bfdde796c2f9aedb2))
+
 ## [0.18.5] - 2026-12-22
 
 ### Changed
